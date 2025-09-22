@@ -1,0 +1,14 @@
+numpy
+pandas
+langchain
+langchain-community
+langgraph
+langsmith
+qdrant_client
+langchain_google_genai
+langchain_openai
+fastapi
+uvicorn
+starlette
+python-multipart
+python-dotenv
